@@ -10,7 +10,7 @@ function main(): void {
   let bad = false;
   for (const ch of chars) {
     const n = ch.codePointAt(0) as number;
-    if ((n < 32 && n !== 10) || n === 127) {
+    if (n < 32 || n === 127) {
       bad = true;
     }
   }
